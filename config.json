@@ -1,0 +1,6 @@
+{
+  "version_minima": 2,
+  "apk": "https://github.com/spacehowen/krypt-browser/releases/download/v1.1/krypt-browser.apk",
+  "version_nombre": "1.1",
+  "notas": "Corregido el botón atr\u00e1s del sistema en los perfiles (ahora navega el historial y pregunta qu\u00e9 hacer al salir), y el visor de perfiles ahora bloquea anuncios y rastreadores como el navegador principal."
+}
